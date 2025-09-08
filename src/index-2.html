@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CookPal</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/output.css" rel="stylesheet" />
+    <script
+      src="https://kit.fontawesome.com/8ba3c3513a.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  </head>
+  <body>
+    <nav
+      class="w-full bg-[#FFFFFF] py-4 px-15 lg:flex justify-between fixed hidden"
+    >
+      <button class="hover:cursor-pointer">☰</button>
+      <img src="/src/images/Cookpal1@2x.svg" alt="logo" />
+      <div class="flex bg-[#F3F3F3] rounded overflow-hidden gap-3">
+        <select
+          class="px-3 py-2 text-sm text-gray-700 bg-[#F3F3F3] outline-none"
+        >
+          <option>All Categories</option>
+          <option>Food</option>
+          <option>Drinks</option>
+          <option>Snacks</option>
+        </select>
+        <div class="h-4 w-0.5 bg-gray-500 self-center rounded-[1px]"></div>
+        <input
+          type="text"
+          placeholder="Search for recipes..."
+          class="px-3 py-2 text-sm outline-none"
+        />
+        <button
+          class="px-4 bg-[#509E2F] hover:bg-green-700 items-center justify-center"
+        >
+          <i class="fa-solid fa-magnifying-glass text-white"></i>
+        </button>
+      </div>
+      <div class="flex gap-6">
+        <div class="p-2.5 content-center">
+          <p
+            class="font-poppins font-medium text-base text-[#509E2F] leading-[100%]"
+          >
+            Home
+          </p>
+        </div>
+        <div class="p-2.5 content-center">
+          <p class="font-poppins font-medium text-base leading-[100%]">
+            Explore
+          </p>
+        </div>
+        <div class="p-2.5 content-center">
+          <p class="font-poppins font-medium text-base leading-[100%]">Help</p>
+        </div>
+      </div>
+      <img src="/src/images/Profile@2x.svg" alt="img" class="w-10.5" />
+    </nav>
+    <div
+      class="flex flex-col gap-10 py-4 lg:py-8 lg:px-15 px-3 w-full lg:pt-25"
+    >
+      <div
+        class="bg-[url('/src/images/cookpal-banner-bg.png')] bg-contain bg-no-repeat bg-center h-[355px] pt-20 px-20 hidden lg:block"
+      >
+        <div class="flex flex-col gap-2">
+          <p
+            class="font-poppins font-medium text-2xl text-[#DC582A] leading-[127%]"
+          >
+            Trending now
+          </p>
+          <h1
+            class="font-poppins font-bold text-[40px] leading-[127%] text-white w-110"
+          >
+            Mike’s famous salad with cheese
+          </h1>
+          <p class="font-poppins font-medium text-xl leading-[127%] text-white">
+            By John Mike
+          </p>
+        </div>
+        <div
+          class="content-center flex flex-col gap-1 w-22 items-center justify-self-center mt-11"
+        >
+          <img src="/src/images/Group 18120.png" alt="" />
+          <img src="/src/images/Group 18121.png" alt="" />
+        </div>
+      </div>
+      <div
+        class="bg-[linear-gradient(90deg,#252525_-16.65%,rgba(0,0,0,0)_100%),url('/src/images/mobile-cookpal-banner-bg.jpg')] bg-cover bg-no-repeat bg-center w-full rounded-3xl lg:hidden py-4 px-5"
+      >
+        <div class="flex flex-col gap-2">
+          <p
+            class="font-poppins font-medium text-2xl text-[#DC582A] leading-[127%]"
+          >
+            Trending now
+          </p>
+          <h1
+            class="font-poppins font-bold text-[30px] leading-[100%] text-white"
+          >
+            Mike’s famous salad with cheese
+          </h1>
+          <p class="font-poppins font-medium text-xl leading-[127%] text-white">
+            By John Mike
+          </p>
+        </div>
+        <div
+          class="content-center flex flex-col gap-1 w-22 items-center justify-self-center mt-11"
+        >
+          <img src="/src/images/Group 18120.png" alt="" />
+          <img src="/src/images/Group 18121.png" alt="" />
+        </div>
+      </div>
+      <div class="flex w-full justify-between gap-y-6 lg:flex-nowrap flex-wrap">
+        <button
+          class="lg:p-7.5 p-4 rounded-[10px] lg:w-58 w-45 bg-[#F6784C] hover:opacity-[0.7] text-white"
+        >
+          Recipes&nbsp;&&nbsp;Menus&nbsp;>
+        </button>
+        <button
+          class="lg:p-7.5 p-4 rounded-[10px] lg:w-58 w-45 bg-[#C4D600] hover:opacity-[0.7] text-white"
+        >
+          Share&nbsp;Your&nbsp;Recipes&nbsp;>
+        </button>
+        <button
+          class="lg:p-7.5 p-4 rounded-[10px] lg:w-58 w-45 bg-[#EAAA00] hover:opacity-[0.7] text-white"
+        >
+          Custom&nbsp;Meal&nbsp;Plans&nbsp;>
+        </button>
+        <button
+          class="lg:p-7.5 p-4 rounded-[10px] lg:w-58 w-45 bg-[#ED8B00] hover:opacity-[0.7] text-white"
+        >
+          Create&nbsp;Grocery&nbsp;Lists&nbsp;>
+        </button>
+        <button
+          class="lg:p-7.5 p-4 rounded-[10px] lg:w-58 w-45 bg-[#84BD00] hover:opacity-[0.7] text-white"
+        >
+          Cooking&nbsp;tips&nbsp;&&nbsp;tricks&nbsp;>
+        </button>
+      </div>
+      <div class="flex justify-between">
+        <div>
+          <div class="flex py-[15px] px-3">
+            <p class="font-poppins font-semibold text-[22px]">Filters</p>
+          </div>
+          <div class="flex flex-col py-[15px] px-3 gap-2.5">
+            <p class="font-poppins font-medium text-base leading-[100%]">
+              Diet
+            </p>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Vaggies</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Dairy</span
+              >
+            </label>
+          </div>
+          <div class="flex flex-col py-[15px] px-3 gap-2.5">
+            <p class="font-poppins font-medium text-base leading-[100%]">
+              Allegies
+            </p>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Gluten</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Lorem</span
+              >
+            </label>
+          </div>
+          <div class="flex flex-col py-[15px] px-3 gap-2.5">
+            <p class="font-poppins font-medium text-base leading-[100%]">
+              Cuisines
+            </p>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Pakistani</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Indian</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Persian</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >British</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Irish</span
+              >
+            </label>
+            <p
+              class="text-[#509E2F] text-xs font-inter font-normal leading-[100%]"
+            >
+              See more
+            </p>
+          </div>
+          <div class="flex flex-col py-[15px] px-3 gap-2.5">
+            <p class="font-poppins font-medium text-base leading-[100%]">
+              Goal
+            </p>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Weight Loss</span
+              >
+            </label>
+            <label class="inline-flex items-center space-x-2 cursor-pointer">
+              <input type="checkbox" class="hidden peer" />
+              <span
+                class="w-5 h-5 border border-gray-400 rounded-sm peer-checked:bg-green-500"
+              ></span>
+              <span class="text-[#253D4E] font-inter font-normal text-sm"
+                >Get Active</span
+              >
+            </label>
+          </div>
+        </div>
+        <div class="flex flex-col gap-10">
+          <div class="flex justify-between w-full flex-col lg:flex-row gap-y-5">
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-2.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-3.svg"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-4.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-between w-full flex-col lg:flex-row gap-y-5">
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-1.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-4.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-2.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <h1 class="font-inter font-semibold lg:text-4xl text-3xl leading-6">
+            Recommended Recipes
+          </h1>
+          <div class="flex justify-between w-full flex-col lg:flex-row gap-y-5">
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-5.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-6.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-4.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-between w-full flex-col lg:flex-row gap-y-5">
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-3.svg"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-6.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="rounded-2xl shadow-md p-0.5 pb-1.5 flex flex-col">
+              <img
+                src="/src/images/russian-salad-5.png"
+                alt="img"
+                class="lg:w-72.5 w-full"
+              />
+              <p
+                class="font-inter font-medium text-[10px] text-[#A1A1A1] pl-3.5"
+              >
+                Dairy Free
+              </p>
+              <div
+                class="flex flex-col gap-1 self-center lg:w-65 w-full lg:p-0 p-3.5"
+              >
+                <div class="flex justify-between">
+                  <p class="font-inter font-bold text-xl leading-6">
+                    Russian Salad
+                  </p>
+                  <div class="flex gap-0.5">
+                    <i class="fa-solid fa-star text-amber-300 text-xs"></i>
+                    <p
+                      class="font-inter font-medium text-xs text-[#A1A1A1] pl-1"
+                    >
+                      4.5
+                    </p>
+                  </div>
+                </div>
+                <div class="flex justify-between">
+                  <p
+                    class="font-inter font-semibold text-xl text-[#DC582A] leading-[137%]"
+                  >
+                    40 min
+                  </p>
+                  <div class="flex gap-1">
+                    <i class="fa-regular fa-heart"></i>
+                    <i class="fa-regular fa-comment"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button
+        class="lg:w-100 w-40 py-4.5 bg-[#509E2F] rounded-xl text-white self-center hover:opacity-[0.7] active:bg-amber-500"
+      >
+        Load More
+      </button>
+    </div>
+    <div
+      class="w-full lg:py-20 py-5 lg:px-15 px-4 lg:pb-10 flex flex-col gap-20"
+    >
+      <div class="flex w-full justify-between flex-col lg:flex-row gap-y-10">
+        <div class="flex flex-col gap-4">
+          <img src="/src/images/Cookpal1@2x.svg" alt="logo" class="w-24" />
+          <p
+            class="w-72.5 font-poppins font-normal text-base text-[#253D4E] leading-[180%]"
+          >
+            Cookpal is a recipe website with a wide variety of delicious
+            recipes, easy-to-use search function. Join our community and let's
+            cook together!
+          </p>
+        </div>
+        <div class="flex flex-col gap-6">
+          <h3
+            class="flex font-poppins font-semibold text-xl leading-6.5 text-[#253D4E]"
+          >
+            Company
+          </h3>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Home
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Explore
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Team
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            About Us
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Activity
+          </p>
+        </div>
+        <div class="flex flex-col gap-6">
+          <h3
+            class="flex font-poppins font-semibold text-xl leading-6.5 text-[#253D4E]"
+          >
+            Resources
+          </h3>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Blog
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Use Cases
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Testimonials
+          </p>
+          <p
+            class="font-poppins font-medium text-base leading-5 text-[#00000099]"
+          >
+            Insights
+          </p>
+        </div>
+        <div class="flex flex-col gap-6">
+          <img src="/src/images/Cookpal1@2x.svg" alt="img" class="w-24" />
+          <p class="font-poppins font-light text-sm leading-5 text-[#00000099]">
+            Ut risus mattis interdum faucibus facilisi. Facilisi purus accumsan
+            aliquam.
+          </p>
+          <div class="flex gap-2">
+            <div class="lg:w-72.5 flex py-3 px-4 border-2 rounded-sm">
+              <input
+                type="text"
+                placeholder="Your Email"
+                class="outline-none lg:w-59.5 w-48"
+              />
+              <p class="text-[#253D4E]">@</p>
+            </div>
+            <button class="text-white bg-[#509E2F] p-3 rounded-sm">
+              Subscribe
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="flex w-[195px] justify-between place-self-center">
+        <i class="fa-brands fa-square-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </div>
+    </div>
+  </body>
+</html>
